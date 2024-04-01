@@ -1,6 +1,6 @@
 
 # **Add Craft**
-https://communicrafty.onrender.com/craft/65e38a02851707dc24fea00d
+https://communicrafty.onrender.com/craft/65e38a02851707dc24fea00d <br>
 https://communicrafty.onrender.com/craft/:categoryId
 This HTTP POST request is used to add new craft to the user's profile specific category by its ID.
 ### Request Body
@@ -11,7 +11,7 @@ This HTTP POST request is used to add new craft to the user's profile specific c
 - List of crafts (object)
 
 # **Update Craft**
-https://communicrafty.onrender.com/craft/65e38a02851707dc24fea00d
+https://communicrafty.onrender.com/craft/65e38a02851707dc24fea00d <br>
 https://communicrafty.onrender.com/craft/:categoryId
 This HTTP POST request is used to update a craft you add it before.
 ### Request Body
@@ -45,7 +45,7 @@ Example response body:<br>
     ]<br>
 }<br>
 # **Get users By Craft**
-https://communicrafty.onrender.com/craft/findByCraft/65e38a02851707dc24fea00d
+https://communicrafty.onrender.com/craft/findByCraft/65e38a02851707dc24fea00d <br>
 https://communicrafty.onrender.com/craft/findByCraft/:categoryId
 This endpoint makes an HTTP GET request to retrieve craft information based on the craft ID provided in the URL. The response will have a status code of 201 and a content type of application/json. The response body will include a message field and an array of users' IDs. Additionally, it will contain an array of user profiles, each with fields for user ID, username, email, and phone number.
 
@@ -53,7 +53,7 @@ This endpoint makes an HTTP GET request to retrieve craft information based on t
 
 
 # **Delete Craft**
-https://communicrafty.onrender.com/craft/delete/65e3861be19efec069412341
+https://communicrafty.onrender.com/craft/delete/65e3861be19efec069412341 <br>
 https://communicrafty.onrender.com/craft/delete/:categoryId
 This endpoint is used to delete a specific craft with the given ID. 
 
